@@ -1,0 +1,22 @@
+# ML / Data
+*.h5
+*.pt
+*.pkl
+*.onnx
+data/
+datasets/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
+
+# Web
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+
